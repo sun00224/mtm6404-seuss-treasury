@@ -39,3 +39,22 @@
 .read-the-docs {
   color: #888;
 }
+
+nav a {
+  margin: 10px;
+}
+
+.books {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.books img {
+  width: 150px;
+}
+
+.book-details img {
+  width: 250px;
+}
